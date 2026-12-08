@@ -1,0 +1,23 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Test and tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Audio files (original and generated)
+*.wav
+
+# University assignment source PDF
+P_4d61f898e6db4527a10889e04c5635ac.pdf
+
+# IDE and operating system
+.idea/
+.DS_Store
+Thumbs.db

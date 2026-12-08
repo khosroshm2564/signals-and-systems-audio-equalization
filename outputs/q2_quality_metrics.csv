@@ -1,0 +1,3 @@
+fir_nonzero_coefficients,last_nonzero_fir_index,comparison_interval,original_samples,channel_output_samples,recovered_output_samples,mae,rmse,maximum_absolute_error,original_wav_scale_playback_only,channel_wav_scale_playback_only,recovered_wav_scale_playback_only
+40,72324,samples 0 through 132299; zero-delay aligned,132300,141120,213444,746.668564943,1489.79328968,8829.68737933,1,0.657025269817,0.886470844512
+80,142884,samples 0 through 132299; zero-delay aligned,132300,141120,284004,3.06356803032e-12,4.28715815538e-12,4.0017766878e-11,1,0.657025269817,1
